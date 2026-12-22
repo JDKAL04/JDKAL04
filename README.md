@@ -5,7 +5,7 @@ I build web apps from the first idea to the deployed site: the product, the inte
 ## Projects
 
 ### [Takeback](https://github.com/JDKAL04/takeback) · [play it](https://takeback-chess.vercel.app)
-A chess roguelite: fifty fights from a 5 by 5 board of pawns to the King, six bosses with their own powers, a shop, and upgrades that last between runs. It runs on a chess engine I wrote from scratch, checked against about 16 million known positions, and also offers plain chess at five rated strengths, puzzles made from your own mistakes, and opening lessons.
+Chess in the browser, two ways. The roguelite is fifty fights from a 5 by 5 board of pawns to the King, with six bosses that have their own powers, a shop, and upgrades that last between runs. The chess mode is a full game against the computer at five strengths measured against real ratings, with puzzles made from your own mistakes and opening lessons. Both run on a chess engine I wrote from scratch, checked against about 16 million known positions.
 <br>TypeScript · React · Web Workers · Supabase · Vercel
 
 ### [Repo Doctor](https://github.com/JDKAL04/repo-doctor) · [try it](https://my-repo-reviewer.vercel.app)
