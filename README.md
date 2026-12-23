@@ -2,12 +2,6 @@
 
 Computer Science and Engineering graduate (Shiv Nadar University, 2026; Minor in Economics) working in reinforcement learning, applied machine learning and full-stack development. Every project below is open source under the MIT licence, has its own README and tests, and the ones with a link run in the browser right now.
 
-## Research
-
-- **Optimizing Packet Delivery Ratio for Mission-Critical Applications in Non-Terrestrial Network Using Reinforcement Learning.** Accepted at the 41st International Conference on Information Networking (ICOIN 2027), IEEE. Models packet delivery for UAV swarms in post-disaster networks as a Markov Decision Process and compares six tabular reinforcement learning methods in NVIDIA Sionna simulations.
-- **Street-level greenery in 48 Indian cities** (in preparation). Measures greenery from 96,000 Google Street View images and compares it with satellite vegetation and citizens' satisfaction in the national Ease of Living survey, after benchmarking 14 segmentation models.
-- **Teaching Assistant, Reinforcement Learning**, Shiv Nadar University (Spring 2026): led and graded the course's laboratory sessions.
-
 ## Projects
 
 ### [Takeback](https://github.com/JDKAL04/takeback) · [play it](https://takeback-chess.vercel.app)
